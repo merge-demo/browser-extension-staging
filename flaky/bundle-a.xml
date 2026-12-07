@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite name="flaky-bundle-a" tests="3" failures="0" timestamp="2026-12-07T16:07:07.110Z">
+  <testsuite name="flaky-bundle-a" tests="3" failures="0" timestamp="2026-12-07T16:08:14.311Z">
     <testcase classname="flaky-bundle-a" name="alpha" file="tests/flaky-bundle-a.spec.ts" time="0.01"/>
     <testcase classname="flaky-bundle-a" name="beta" file="tests/flaky-bundle-a.spec.ts" time="0.01"/>
     <testcase classname="flaky-bundle-a" name="gamma" file="tests/flaky-bundle-a.spec.ts" time="0.01"/>
